@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0c1054d6732e1894fad9781087fb39f7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - movementAction: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  - jumpAction: {instanceID: 0}
+  - footstepSound: {instanceID: 0}
+  - orientation: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
